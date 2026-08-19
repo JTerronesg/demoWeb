@@ -1,0 +1,12 @@
+LANDING PAGE TRADICIONAL - VILMA ESPINOZA
+
+1. Para ver la página, haz doble clic en index.html.
+2. Para editar el contenido, abre index.html con Visual Studio Code.
+3. Para cambiar colores y diseño, edita styles.css.
+4. Para cambiar el comportamiento del formulario, edita script.js.
+
+No necesitas instalar Node.js, Next.js ni ejecutar comandos.
+
+IMPORTANTE:
+El formulario todavía no envía mensajes. Debes conectarlo al correo,
+WhatsApp o servicio de formularios profesional de Vilma Espinoza.
